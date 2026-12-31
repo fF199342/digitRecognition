@@ -194,7 +194,7 @@ Untracked files:
         requirements.txt
 $ git add report.md report-pics/ tools/ requirements.txt
 $ git commit -m "docs: 提交实践报告、报告配图与复现脚本"
-[2023110788 PR #1（4 次提交）] docs: 提交实践报告、报告配图与复现脚本
+[2023110788] docs: 提交实践报告、报告配图与复现脚本
 ```
 
 数据集仓库用于提交标注修复：
@@ -204,7 +204,7 @@ $ cd num1to6dataset
 $ git checkout -b 2023110788
 $ git add labels/test labels/label_fix_log.csv
 $ git commit -m "fix(labels): 修复测试集标签的冲突标记与类别ID偏移"
-[2023110788 `065ba47`] fix(labels): 修复测试集标签的冲突标记与类别ID偏移
+[2023110788 065ba47] fix(labels): 修复测试集标签的冲突标记与类别ID偏移
  41 files changed, 240 insertions(+), 357 deletions(-)
 $ git log --oneline -3
 036fb20 fix(labels): 修复测试集标签的冲突标记与类别ID偏移
@@ -232,8 +232,8 @@ $ git log --oneline -3
 
 | 仓库 | 分支 | 提交 | 内容 |
 | --- | --- | --- | --- |
-| digitRecognition | `2023110788` | `PR #1（4 次提交）` | report.md、report-pics/、tools/、requirements.txt |
-| num1to6dataset | `2023110788` | ``065ba47`` | 40 个标签文件修正 + `label_fix_log.csv` |
+| digitRecognition | `2023110788` | PR #1（4 次提交） | report.md、report-pics/、tools/、requirements.txt |
+| num1to6dataset | `2023110788` | `065ba47` | 40 个标签文件修正 + `label_fix_log.csv` |
 
 - 代码仓库 PR：https://github.com/fF199342/digitRecognition/pull/1
 - 数据集仓库 PR：https://github.com/fF199342/num1to6dataset/pull/1
@@ -338,7 +338,6 @@ PR 曲线与 F1 曲线（曲线的"拐点"直接对应可选的置信度阈值�
 - 纵轴为**预测**类别、横轴为**真实**类别，对角线为正确识别；
 - **`background` 列**的数值是漏检（真值为某数字却预测成背景），**`background` 行**的数值是误检（背景被判成数字）；
 - 本次结果：对角线 479 / 513 / 502 / 522 / 521 / 451，TP 合计 2988；`background` 列漏检合计 332（各类 94 / 47 / 57 / 38 / 38 / 58）；`background` 行误检合计 332；非对角线的类别错分仅约 92 个（2.7%），以相邻数字混淆为主（3↔2、4↔3、6↔5 各 13~15 例）；
-- TP=1200，漏检(FN)=0，误检(FP)=1
 
 ### 7.3 分类正确性 vs 定位准确性
 
