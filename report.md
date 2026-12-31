@@ -218,7 +218,7 @@ $ git log --oneline -3
 
 | 仓库 | 分支 | 提交 | 内容 |
 | --- | --- | --- | --- |
-| digitRecognition | `2023110788` | PR #1（4 次提交） | report.md、report-pics/、tools/、requirements.txt |
+| digitRecognition | `2023110788` | PR #1（10 次提交） | report.md、report-pics/、tools/、requirements.txt |
 | num1to6dataset | `2023110788` | `065ba47` | 40 个标签文件修正 + `label_fix_log.csv` |
 
 - 代码仓库 PR：https://github.com/fF199342/digitRecognition/pull/1
